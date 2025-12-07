@@ -1,0 +1,74 @@
+\hypertarget{classLRUCache2Q}{}\doxysection{LRUCache2Q$<$ K, V $>$ Class Template Reference}
+\label{classLRUCache2Q}\index{LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}}
+
+
+{\ttfamily \#include $<$LRUCache2\+Q.\+hpp$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLRUCache2Q_a402c7fda9c00d4950650a4d9a445a001}{LRUCache2Q}} (size\+\_\+t capacity)
+\item 
+void \mbox{\hyperlink{classLRUCache2Q_aa343ee50c1a172b189a66b3f2b43643c}{put}} (const K \&key, const V \&value)
+\item 
+std\+::optional$<$ V $>$ \mbox{\hyperlink{classLRUCache2Q_a98871cd7c2c5da64fbdc0b409027b7b1}{get}} (const K \&key)
+\item 
+void \mbox{\hyperlink{classLRUCache2Q_a089a4b38c92d3d530acf651b9e050af2}{remove}} (const K \&key)
+\item 
+size\+\_\+t \mbox{\hyperlink{classLRUCache2Q_ae04cd5787e87052c388220e2659d6d8f}{size}} () const
+\item 
+void \mbox{\hyperlink{classLRUCache2Q_a7915e420e2bec25dff7598ca077abbff}{evict}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classLRUCache2Q_a402c7fda9c00d4950650a4d9a445a001}\label{classLRUCache2Q_a402c7fda9c00d4950650a4d9a445a001}} 
+\index{LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}!LRUCache2Q@{LRUCache2Q}}
+\index{LRUCache2Q@{LRUCache2Q}!LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{LRUCache2Q()}{LRUCache2Q()}}
+{\footnotesize\ttfamily template$<$typename K , typename V $>$ \\
+\mbox{\hyperlink{classLRUCache2Q}{LRUCache2Q}}$<$ K, V $>$\+::\mbox{\hyperlink{classLRUCache2Q}{LRUCache2Q}} (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{capacity }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classLRUCache2Q_a7915e420e2bec25dff7598ca077abbff}\label{classLRUCache2Q_a7915e420e2bec25dff7598ca077abbff}} 
+\index{LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}!evict@{evict}}
+\index{evict@{evict}!LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{evict()}{evict()}}
+{\footnotesize\ttfamily template$<$typename K , typename V $>$ \\
+void \mbox{\hyperlink{classLRUCache2Q}{LRUCache2Q}}$<$ K, V $>$\+::evict}
+
+\mbox{\Hypertarget{classLRUCache2Q_a98871cd7c2c5da64fbdc0b409027b7b1}\label{classLRUCache2Q_a98871cd7c2c5da64fbdc0b409027b7b1}} 
+\index{LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}!get@{get}}
+\index{get@{get}!LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily template$<$typename K , typename V $>$ \\
+std\+::optional$<$V$>$ \mbox{\hyperlink{classLRUCache2Q}{LRUCache2Q}}$<$ K, V $>$\+::get (\begin{DoxyParamCaption}\item[{const K \&}]{key }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\mbox{\Hypertarget{classLRUCache2Q_aa343ee50c1a172b189a66b3f2b43643c}\label{classLRUCache2Q_aa343ee50c1a172b189a66b3f2b43643c}} 
+\index{LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}!put@{put}}
+\index{put@{put}!LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{put()}{put()}}
+{\footnotesize\ttfamily template$<$typename K , typename V $>$ \\
+void \mbox{\hyperlink{classLRUCache2Q}{LRUCache2Q}}$<$ K, V $>$\+::put (\begin{DoxyParamCaption}\item[{const K \&}]{key,  }\item[{const V \&}]{value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\mbox{\Hypertarget{classLRUCache2Q_a089a4b38c92d3d530acf651b9e050af2}\label{classLRUCache2Q_a089a4b38c92d3d530acf651b9e050af2}} 
+\index{LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}!remove@{remove}}
+\index{remove@{remove}!LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{remove()}{remove()}}
+{\footnotesize\ttfamily template$<$typename K , typename V $>$ \\
+void \mbox{\hyperlink{classLRUCache2Q}{LRUCache2Q}}$<$ K, V $>$\+::remove (\begin{DoxyParamCaption}\item[{const K \&}]{key }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\mbox{\Hypertarget{classLRUCache2Q_ae04cd5787e87052c388220e2659d6d8f}\label{classLRUCache2Q_ae04cd5787e87052c388220e2659d6d8f}} 
+\index{LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}!size@{size}}
+\index{size@{size}!LRUCache2Q$<$ K, V $>$@{LRUCache2Q$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily template$<$typename K , typename V $>$ \\
+size\+\_\+t \mbox{\hyperlink{classLRUCache2Q}{LRUCache2Q}}$<$ K, V $>$\+::size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Storage\+Engine/\mbox{\hyperlink{LRUCache2Q_8hpp}{LRUCache2\+Q.\+hpp}}\end{DoxyCompactItemize}

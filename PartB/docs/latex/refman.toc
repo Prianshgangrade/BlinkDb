@@ -1,0 +1,62 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\contentsline {chapter}{\numberline {1}Class Index}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Class List}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}File Index}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}File List}{3}{section.2.1}%
+\contentsline {chapter}{\numberline {3}Class Documentation}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Blink\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}DBServer Class Reference}{5}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Detailed Description}{5}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Constructor \& Destructor Documentation}{5}{subsection.3.1.2}%
+\contentsline {subsubsection}{\numberline {3.1.2.1}BlinkDBServer()}{5}{subsubsection.3.1.2.1}%
+\contentsline {subsubsection}{\numberline {3.1.2.2}$\sim $BlinkDBServer()}{6}{subsubsection.3.1.2.2}%
+\contentsline {subsection}{\numberline {3.1.3}Member Function Documentation}{6}{subsection.3.1.3}%
+\contentsline {subsubsection}{\numberline {3.1.3.1}run()}{6}{subsubsection.3.1.3.1}%
+\contentsline {section}{\numberline {3.2}Resp\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Parser\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}::Command Struct Reference}{6}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Detailed Description}{7}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Member Data Documentation}{7}{subsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.2.1}action}{7}{subsubsection.3.2.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2.2}key}{7}{subsubsection.3.2.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.2.3}value}{7}{subsubsection.3.2.2.3}%
+\contentsline {section}{\numberline {3.3}Connection\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Pool Class Reference}{7}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Detailed Description}{8}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Member Function Documentation}{8}{subsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.2.1}manage\_connections()}{8}{subsubsection.3.3.2.1}%
+\contentsline {section}{\numberline {3.4}Lock\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Free\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Queue$<$ T $>$ Class Template Reference}{8}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Detailed Description}{9}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Member Function Documentation}{9}{subsection.3.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.2.1}dequeue()}{9}{subsubsection.3.4.2.1}%
+\contentsline {subsubsection}{\numberline {3.4.2.2}enqueue()}{9}{subsubsection.3.4.2.2}%
+\contentsline {subsubsection}{\numberline {3.4.2.3}manage\_connections()}{10}{subsubsection.3.4.2.3}%
+\contentsline {section}{\numberline {3.5}Resp\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Parser Class Reference}{10}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Detailed Description}{10}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Member Function Documentation}{10}{subsection.3.5.2}%
+\contentsline {subsubsection}{\numberline {3.5.2.1}parse()}{11}{subsubsection.3.5.2.1}%
+\contentsline {section}{\numberline {3.6}Resp\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Parser\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}::Result Struct Reference}{11}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Detailed Description}{12}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Member Enumeration Documentation}{12}{subsection.3.6.2}%
+\contentsline {subsubsection}{\numberline {3.6.2.1}Status}{12}{subsubsection.3.6.2.1}%
+\contentsline {subsection}{\numberline {3.6.3}Member Data Documentation}{13}{subsection.3.6.3}%
+\contentsline {subsubsection}{\numberline {3.6.3.1}command}{13}{subsubsection.3.6.3.1}%
+\contentsline {subsubsection}{\numberline {3.6.3.2}status}{13}{subsubsection.3.6.3.2}%
+\contentsline {section}{\numberline {3.7}Tcp\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Server Class Reference}{13}{section.3.7}%
+\contentsline {subsection}{\numberline {3.7.1}Detailed Description}{14}{subsection.3.7.1}%
+\contentsline {subsection}{\numberline {3.7.2}Constructor \& Destructor Documentation}{14}{subsection.3.7.2}%
+\contentsline {subsubsection}{\numberline {3.7.2.1}TcpServer()}{14}{subsubsection.3.7.2.1}%
+\contentsline {subsubsection}{\numberline {3.7.2.2}$\sim $TcpServer()}{14}{subsubsection.3.7.2.2}%
+\contentsline {subsection}{\numberline {3.7.3}Member Function Documentation}{14}{subsection.3.7.3}%
+\contentsline {subsubsection}{\numberline {3.7.3.1}send()}{14}{subsubsection.3.7.3.1}%
+\contentsline {subsubsection}{\numberline {3.7.3.2}set\_message\_callback()}{15}{subsubsection.3.7.3.2}%
+\contentsline {subsubsection}{\numberline {3.7.3.3}start()}{15}{subsubsection.3.7.3.3}%
+\contentsline {chapter}{\numberline {4}File Documentation}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Integration/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Blink\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}DBServer.cpp File Reference}{17}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Integration/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Blink\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}DBServer.hpp File Reference}{17}{section.4.2}%
+\contentsline {section}{\numberline {4.3}main.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp File Reference}{18}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Detailed Description}{19}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Function Documentation}{19}{subsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.2.1}main()}{19}{subsubsection.4.3.2.1}%
+\contentsline {section}{\numberline {4.4}Network/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Connection\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Pool.cpp File Reference}{20}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Network/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Resp\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Parser.cpp File Reference}{20}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Network/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Resp\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Parser.hpp File Reference}{21}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Network/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Tcp\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Server.cpp File Reference}{22}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Network/\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Tcp\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Server.hpp File Reference}{22}{section.4.8}%
+\contentsline {chapter}{Index}{25}{section*.28}%

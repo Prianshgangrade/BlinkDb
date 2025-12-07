@@ -1,0 +1,134 @@
+\hypertarget{classTcpServer}{}\doxysection{Tcp\+Server Class Reference}
+\label{classTcpServer}\index{TcpServer@{TcpServer}}
+
+
+A TCP server that handles incoming client connections using epoll for event-\/driven programming.  
+
+
+
+
+{\ttfamily \#include $<$Tcp\+Server.\+hpp$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTcpServer_a838d98bda00a0146f4a0d93a8fdddc44}{Tcp\+Server}} (int port)
+\begin{DoxyCompactList}\small\item\em Constructs a \mbox{\hyperlink{classTcpServer}{Tcp\+Server}} to listen on the specified port. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classTcpServer_a728a9e31c53cf86887f1f6149b1c46dd}{$\sim$\+Tcp\+Server}} ()
+\begin{DoxyCompactList}\small\item\em Destructor to close open file descriptors when the \mbox{\hyperlink{classTcpServer}{Tcp\+Server}} is destroyed. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTcpServer_ad8ecaed8c3a6188103381636c4367dba}{start}} ()
+\begin{DoxyCompactList}\small\item\em Starts the server and enters the event loop to handle incoming connections. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTcpServer_a4f3da145c393c5247b44626f7f0049ee}{send}} (int fd, const std\+::string \&data)
+\begin{DoxyCompactList}\small\item\em Sends data to a client. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classTcpServer_ab02529d26ac8288e44d55d0444f9b7a4}{set\+\_\+message\+\_\+callback}} (std\+::function$<$ void(int, const char $\ast$, size\+\_\+t)$>$ cb)
+\begin{DoxyCompactList}\small\item\em Sets the callback function that will be invoked when a message is received. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A TCP server that handles incoming client connections using epoll for event-\/driven programming. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classTcpServer_a838d98bda00a0146f4a0d93a8fdddc44}\label{classTcpServer_a838d98bda00a0146f4a0d93a8fdddc44}} 
+\index{TcpServer@{TcpServer}!TcpServer@{TcpServer}}
+\index{TcpServer@{TcpServer}!TcpServer@{TcpServer}}
+\doxysubsubsection{\texorpdfstring{TcpServer()}{TcpServer()}}
+{\footnotesize\ttfamily Tcp\+Server\+::\+Tcp\+Server (\begin{DoxyParamCaption}\item[{int}]{port }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Constructs a \mbox{\hyperlink{classTcpServer}{Tcp\+Server}} to listen on the specified port. 
+
+Constructs a TCP server and initializes epoll.
+
+
+\begin{DoxyParams}{Parameters}
+{\em port} & The port on which the server listens for incoming connections.\\
+\hline
+{\em port} & The port on which the server listens for connections. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::runtime\+\_\+error} & If epoll instance creation fails. \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classTcpServer_a728a9e31c53cf86887f1f6149b1c46dd}\label{classTcpServer_a728a9e31c53cf86887f1f6149b1c46dd}} 
+\index{TcpServer@{TcpServer}!````~TcpServer@{$\sim$TcpServer}}
+\index{````~TcpServer@{$\sim$TcpServer}!TcpServer@{TcpServer}}
+\doxysubsubsection{\texorpdfstring{$\sim$TcpServer()}{~TcpServer()}}
+{\footnotesize\ttfamily Tcp\+Server\+::$\sim$\+Tcp\+Server (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Destructor to close open file descriptors when the \mbox{\hyperlink{classTcpServer}{Tcp\+Server}} is destroyed. 
+
+Destructor for \mbox{\hyperlink{classTcpServer}{Tcp\+Server}}. Closes epoll and listener sockets. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classTcpServer_a4f3da145c393c5247b44626f7f0049ee}\label{classTcpServer_a4f3da145c393c5247b44626f7f0049ee}} 
+\index{TcpServer@{TcpServer}!send@{send}}
+\index{send@{send}!TcpServer@{TcpServer}}
+\doxysubsubsection{\texorpdfstring{send()}{send()}}
+{\footnotesize\ttfamily void Tcp\+Server\+::send (\begin{DoxyParamCaption}\item[{int}]{fd,  }\item[{const std\+::string \&}]{data }\end{DoxyParamCaption})}
+
+
+
+Sends data to a client. 
+
+Sends data to a client through the specified file descriptor.
+
+
+\begin{DoxyParams}{Parameters}
+{\em fd} & The socket file descriptor of the client. \\
+\hline
+{\em data} & The data to send to the client.\\
+\hline
+{\em fd} & The client socket file descriptor. \\
+\hline
+{\em data} & The string data to send. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classTcpServer_ab02529d26ac8288e44d55d0444f9b7a4}\label{classTcpServer_ab02529d26ac8288e44d55d0444f9b7a4}} 
+\index{TcpServer@{TcpServer}!set\_message\_callback@{set\_message\_callback}}
+\index{set\_message\_callback@{set\_message\_callback}!TcpServer@{TcpServer}}
+\doxysubsubsection{\texorpdfstring{set\_message\_callback()}{set\_message\_callback()}}
+{\footnotesize\ttfamily void Tcp\+Server\+::set\+\_\+message\+\_\+callback (\begin{DoxyParamCaption}\item[{std\+::function$<$ void(int, const char $\ast$, size\+\_\+t)$>$}]{cb }\end{DoxyParamCaption})}
+
+
+
+Sets the callback function that will be invoked when a message is received. 
+
+Sets the callback function to be triggered on message reception.
+
+
+\begin{DoxyParams}{Parameters}
+{\em cb} & A callback function that takes the client\textquotesingle{}s socket file descriptor, the message data, and the message size.\\
+\hline
+{\em cb} & A function that handles incoming messages. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classTcpServer_ad8ecaed8c3a6188103381636c4367dba}\label{classTcpServer_ad8ecaed8c3a6188103381636c4367dba}} 
+\index{TcpServer@{TcpServer}!start@{start}}
+\index{start@{start}!TcpServer@{TcpServer}}
+\doxysubsubsection{\texorpdfstring{start()}{start()}}
+{\footnotesize\ttfamily void Tcp\+Server\+::start (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Starts the server and enters the event loop to handle incoming connections. 
+
+Starts the epoll event loop, handling incoming connections and messages.
+
+The method continuously waits for events such as new connections or data from clients, and processes them accordingly.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::runtime\+\_\+error} & If epoll\+\_\+wait fails. \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Network/\mbox{\hyperlink{TcpServer_8hpp}{Tcp\+Server.\+hpp}}\item 
+Network/\mbox{\hyperlink{TcpServer_8cpp}{Tcp\+Server.\+cpp}}\end{DoxyCompactItemize}

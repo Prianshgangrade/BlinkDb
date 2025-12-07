@@ -1,0 +1,4 @@
+<map id="RespParser::Result" name="RespParser::Result">
+<area shape="rect" id="node1" title="Holds the result of a RESP parsing operation." alt="" coords="19,95,161,121"/>
+<area shape="rect" id="node2" href="$structRespParser_1_1Command.html" title="Represents a parsed RESP command." alt="" coords="5,5,175,32"/>
+</map>

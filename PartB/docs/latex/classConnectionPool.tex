@@ -1,0 +1,49 @@
+\hypertarget{classConnectionPool}{}\doxysection{Connection\+Pool Class Reference}
+\label{classConnectionPool}\index{ConnectionPool@{ConnectionPool}}
+
+
+Connection pool for managing network connections.  
+
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classConnectionPool_a174a587c176839199026e76b3d246c09}{manage\+\_\+connections}} (int max\+\_\+conn=10000)
+\begin{DoxyCompactList}\small\item\em Manages active connections with exponential backoff. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Connection pool for managing network connections. 
+
+Ensures that connections are acquired efficiently with exponential backoff. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classConnectionPool_a174a587c176839199026e76b3d246c09}\label{classConnectionPool_a174a587c176839199026e76b3d246c09}} 
+\index{ConnectionPool@{ConnectionPool}!manage\_connections@{manage\_connections}}
+\index{manage\_connections@{manage\_connections}!ConnectionPool@{ConnectionPool}}
+\doxysubsubsection{\texorpdfstring{manage\_connections()}{manage\_connections()}}
+{\footnotesize\ttfamily void Connection\+Pool\+::manage\+\_\+connections (\begin{DoxyParamCaption}\item[{int}]{max\+\_\+conn = {\ttfamily 10000} }\end{DoxyParamCaption})}
+
+
+
+Manages active connections with exponential backoff. 
+
+Manages connections with an exponential backoff strategy.
+
+
+\begin{DoxyParams}{Parameters}
+{\em max\+\_\+conn} & Maximum number of connections allowed.\\
+\hline
+\end{DoxyParams}
+This function continuously attempts to acquire a connection, increasing the delay between attempts up to a maximum limit.
+
+
+\begin{DoxyParams}{Parameters}
+{\em max\+\_\+conn} & Maximum number of connections to handle. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Network/\mbox{\hyperlink{ConnectionPool_8cpp}{Connection\+Pool.\+cpp}}\end{DoxyCompactItemize}

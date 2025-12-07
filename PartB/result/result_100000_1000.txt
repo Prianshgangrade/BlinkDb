@@ -1,0 +1,38 @@
+SET: 0.00SET: 81700.00SET: 80388.67SET: 79470.74SET: 78510.79SET: 77759.81====== SET ======
+  100000 requests completed in 1.29 seconds
+  1000 parallel clients
+  3 bytes payload
+  keep alive: 1
+  multi-thread: no
+
+0.00% <= 3 milliseconds
+0.03% <= 4 milliseconds
+2.67% <= 5 milliseconds
+19.18% <= 6 milliseconds
+84.59% <= 7 milliseconds
+97.18% <= 8 milliseconds
+99.62% <= 9 milliseconds
+100.00% <= 9 milliseconds
+77639.75 requests per second
+
+GET: 0.00GET: 86478.77GET: 80387.91GET: 78577.78GET: 77162.24GET: 76115.48====== GET ======
+  100000 requests completed in 1.32 seconds
+  1000 parallel clients
+  3 bytes payload
+  keep alive: 1
+  multi-thread: no
+
+0.00% <= 3 milliseconds
+0.95% <= 4 milliseconds
+6.25% <= 5 milliseconds
+22.32% <= 6 milliseconds
+72.02% <= 7 milliseconds
+94.11% <= 8 milliseconds
+97.90% <= 9 milliseconds
+99.19% <= 10 milliseconds
+99.54% <= 11 milliseconds
+100.00% <= 12 milliseconds
+100.00% <= 12 milliseconds
+75930.14 requests per second
+
+

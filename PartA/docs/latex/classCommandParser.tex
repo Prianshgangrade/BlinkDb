@@ -1,0 +1,55 @@
+\hypertarget{classCommandParser}{}\doxysection{Command\+Parser Class Reference}
+\label{classCommandParser}\index{CommandParser@{CommandParser}}
+
+
+Parses user input commands into structured data.  
+
+
+
+
+{\ttfamily \#include $<$Command\+Parser.\+hpp$>$}
+
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structCommandParser_1_1ParsedCommand}{Parsed\+Command}}
+\begin{DoxyCompactList}\small\item\em Stores parsed command components. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{structCommandParser_1_1ParsedCommand}{Parsed\+Command}} \mbox{\hyperlink{classCommandParser_a318522caf76faa6cc0b9c3f4fcb9bd03}{parse}} (const std\+::string \&input)
+\begin{DoxyCompactList}\small\item\em Parses a command string into a structured format. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Parses user input commands into structured data. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCommandParser_a318522caf76faa6cc0b9c3f4fcb9bd03}\label{classCommandParser_a318522caf76faa6cc0b9c3f4fcb9bd03}} 
+\index{CommandParser@{CommandParser}!parse@{parse}}
+\index{parse@{parse}!CommandParser@{CommandParser}}
+\doxysubsubsection{\texorpdfstring{parse()}{parse()}}
+{\footnotesize\ttfamily static \mbox{\hyperlink{structCommandParser_1_1ParsedCommand}{Parsed\+Command}} Command\+Parser\+::parse (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{input }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Parses a command string into a structured format. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em input} & The raw command string. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\mbox{\hyperlink{structCommandParser_1_1ParsedCommand}{Parsed\+Command}} structure containing command details. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::runtime\+\_\+error} & If the command format is invalid. \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+REPL/\mbox{\hyperlink{CommandParser_8hpp}{Command\+Parser.\+hpp}}\end{DoxyCompactItemize}

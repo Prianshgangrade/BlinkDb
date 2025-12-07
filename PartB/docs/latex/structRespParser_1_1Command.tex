@@ -1,0 +1,63 @@
+\hypertarget{structRespParser_1_1Command}{}\doxysection{Resp\+Parser\+::Command Struct Reference}
+\label{structRespParser_1_1Command}\index{RespParser::Command@{RespParser::Command}}
+
+
+Represents a parsed RESP command.  
+
+
+
+
+{\ttfamily \#include $<$Resp\+Parser.\+hpp$>$}
+
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{structRespParser_1_1Command_af4393a003da778fab3fa293f5d168a18}{action}}
+\begin{DoxyCompactList}\small\item\em The command type (SET, GET, DEL). \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structRespParser_1_1Command_aa63b34b931fbfaf30ff78106961e4070}{key}}
+\begin{DoxyCompactList}\small\item\em The key associated with the command. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{structRespParser_1_1Command_ae14a4104f793c3b68f9d6d35e7ca335e}{value}}
+\begin{DoxyCompactList}\small\item\em The value (only for SET command). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a parsed RESP command. 
+
+Stores the extracted command action (e.\+g., {\ttfamily SET}, {\ttfamily GET}, {\ttfamily DEL}), key, and optional value. 
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{structRespParser_1_1Command_af4393a003da778fab3fa293f5d168a18}\label{structRespParser_1_1Command_af4393a003da778fab3fa293f5d168a18}} 
+\index{RespParser::Command@{RespParser::Command}!action@{action}}
+\index{action@{action}!RespParser::Command@{RespParser::Command}}
+\doxysubsubsection{\texorpdfstring{action}{action}}
+{\footnotesize\ttfamily std\+::string Resp\+Parser\+::\+Command\+::action}
+
+
+
+The command type (SET, GET, DEL). 
+
+\mbox{\Hypertarget{structRespParser_1_1Command_aa63b34b931fbfaf30ff78106961e4070}\label{structRespParser_1_1Command_aa63b34b931fbfaf30ff78106961e4070}} 
+\index{RespParser::Command@{RespParser::Command}!key@{key}}
+\index{key@{key}!RespParser::Command@{RespParser::Command}}
+\doxysubsubsection{\texorpdfstring{key}{key}}
+{\footnotesize\ttfamily std\+::string Resp\+Parser\+::\+Command\+::key}
+
+
+
+The key associated with the command. 
+
+\mbox{\Hypertarget{structRespParser_1_1Command_ae14a4104f793c3b68f9d6d35e7ca335e}\label{structRespParser_1_1Command_ae14a4104f793c3b68f9d6d35e7ca335e}} 
+\index{RespParser::Command@{RespParser::Command}!value@{value}}
+\index{value@{value}!RespParser::Command@{RespParser::Command}}
+\doxysubsubsection{\texorpdfstring{value}{value}}
+{\footnotesize\ttfamily std\+::string Resp\+Parser\+::\+Command\+::value}
+
+
+
+The value (only for SET command). 
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Network/\mbox{\hyperlink{RespParser_8hpp}{Resp\+Parser.\+hpp}}\end{DoxyCompactItemize}

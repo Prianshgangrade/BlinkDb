@@ -1,0 +1,92 @@
+\hypertarget{classLockFreeQueue}{}\doxysection{Lock\+Free\+Queue$<$ T $>$ Class Template Reference}
+\label{classLockFreeQueue}\index{LockFreeQueue$<$ T $>$@{LockFreeQueue$<$ T $>$}}
+
+
+A lock-\/free queue implementation using atomic operations.  
+
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classLockFreeQueue_a98415983efb54b96d3ba8f6b5e890da5}{enqueue}} (T item)
+\begin{DoxyCompactList}\small\item\em Adds an item to the queue. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classLockFreeQueue_a48e36c509002f2c8ad3c57c574e38bf5}{dequeue}} (T \&item)
+\begin{DoxyCompactList}\small\item\em Removes and retrieves an item from the queue. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLockFreeQueue_abe0f3f1d88fae2dbcafc76f49152539a}{manage\+\_\+connections}} (int max\+\_\+conn=10000)
+\begin{DoxyCompactList}\small\item\em Manages connections in a concurrent environment. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T$>$\newline
+class Lock\+Free\+Queue$<$ T $>$}
+
+A lock-\/free queue implementation using atomic operations. 
+
+This queue ensures efficient concurrent access without locks.
+
+
+\begin{DoxyTemplParams}{Template Parameters}
+{\em T} & The type of elements stored in the queue. \\
+\hline
+\end{DoxyTemplParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classLockFreeQueue_a48e36c509002f2c8ad3c57c574e38bf5}\label{classLockFreeQueue_a48e36c509002f2c8ad3c57c574e38bf5}} 
+\index{LockFreeQueue$<$ T $>$@{LockFreeQueue$<$ T $>$}!dequeue@{dequeue}}
+\index{dequeue@{dequeue}!LockFreeQueue$<$ T $>$@{LockFreeQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{dequeue()}{dequeue()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+bool \mbox{\hyperlink{classLockFreeQueue}{Lock\+Free\+Queue}}$<$ T $>$\+::dequeue (\begin{DoxyParamCaption}\item[{T \&}]{item }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Removes and retrieves an item from the queue. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em item} & Reference to store the dequeued item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true if an item was dequeued successfully. 
+
+false if the queue is empty. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLockFreeQueue_a98415983efb54b96d3ba8f6b5e890da5}\label{classLockFreeQueue_a98415983efb54b96d3ba8f6b5e890da5}} 
+\index{LockFreeQueue$<$ T $>$@{LockFreeQueue$<$ T $>$}!enqueue@{enqueue}}
+\index{enqueue@{enqueue}!LockFreeQueue$<$ T $>$@{LockFreeQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{enqueue()}{enqueue()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+void \mbox{\hyperlink{classLockFreeQueue}{Lock\+Free\+Queue}}$<$ T $>$\+::enqueue (\begin{DoxyParamCaption}\item[{T}]{item }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Adds an item to the queue. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em item} & The item to enqueue. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classLockFreeQueue_abe0f3f1d88fae2dbcafc76f49152539a}\label{classLockFreeQueue_abe0f3f1d88fae2dbcafc76f49152539a}} 
+\index{LockFreeQueue$<$ T $>$@{LockFreeQueue$<$ T $>$}!manage\_connections@{manage\_connections}}
+\index{manage\_connections@{manage\_connections}!LockFreeQueue$<$ T $>$@{LockFreeQueue$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{manage\_connections()}{manage\_connections()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+void \mbox{\hyperlink{classLockFreeQueue}{Lock\+Free\+Queue}}$<$ T $>$\+::manage\+\_\+connections (\begin{DoxyParamCaption}\item[{int}]{max\+\_\+conn = {\ttfamily 10000} }\end{DoxyParamCaption})}
+
+
+
+Manages connections in a concurrent environment. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em max\+\_\+conn} & Maximum number of connections to handle. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Network/\mbox{\hyperlink{ConnectionPool_8cpp}{Connection\+Pool.\+cpp}}\end{DoxyCompactItemize}

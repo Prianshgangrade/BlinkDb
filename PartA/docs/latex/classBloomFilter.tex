@@ -1,0 +1,97 @@
+\hypertarget{classBloomFilter}{}\doxysection{Bloom\+Filter Class Reference}
+\label{classBloomFilter}\index{BloomFilter@{BloomFilter}}
+
+
+Implements a probabilistic data structure for fast key existence checks.  
+
+
+
+
+{\ttfamily \#include $<$Bloom\+Filter.\+hpp$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classBloomFilter_ac64807a63dcb653859b3a0984c482221}{Bloom\+Filter}} (size\+\_\+t \mbox{\hyperlink{classBloomFilter_adf4c99ceec3ffe6b87df7e4a2c41c9d8}{size}}=1024 $\ast$1024)
+\begin{DoxyCompactList}\small\item\em Constructs a Bloom filter with a given bit vector size. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classBloomFilter_a6a4586b3259b52bf51502c5daff184d4}{add}} (const std\+::string \&key)
+\begin{DoxyCompactList}\small\item\em Adds a key to the Bloom filter. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBloomFilter_a92edc1af74e2865a650e8271eba74ae7}{contains}} (const std\+::string \&key) const
+\begin{DoxyCompactList}\small\item\em Checks if a key is possibly present in the Bloom filter. \end{DoxyCompactList}\item 
+size\+\_\+t \mbox{\hyperlink{classBloomFilter_adf4c99ceec3ffe6b87df7e4a2c41c9d8}{size}} () const
+\begin{DoxyCompactList}\small\item\em Returns the Bloom filter\textquotesingle{}s size in memory. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implements a probabilistic data structure for fast key existence checks. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classBloomFilter_ac64807a63dcb653859b3a0984c482221}\label{classBloomFilter_ac64807a63dcb653859b3a0984c482221}} 
+\index{BloomFilter@{BloomFilter}!BloomFilter@{BloomFilter}}
+\index{BloomFilter@{BloomFilter}!BloomFilter@{BloomFilter}}
+\doxysubsubsection{\texorpdfstring{BloomFilter()}{BloomFilter()}}
+{\footnotesize\ttfamily Bloom\+Filter\+::\+Bloom\+Filter (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{size = {\ttfamily 1024~$\ast$~1024} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructs a Bloom filter with a given bit vector size. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em size} & The size of the bit vector. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classBloomFilter_a6a4586b3259b52bf51502c5daff184d4}\label{classBloomFilter_a6a4586b3259b52bf51502c5daff184d4}} 
+\index{BloomFilter@{BloomFilter}!add@{add}}
+\index{add@{add}!BloomFilter@{BloomFilter}}
+\doxysubsubsection{\texorpdfstring{add()}{add()}}
+{\footnotesize\ttfamily void Bloom\+Filter\+::add (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{key }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Adds a key to the Bloom filter. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The key to add. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classBloomFilter_a92edc1af74e2865a650e8271eba74ae7}\label{classBloomFilter_a92edc1af74e2865a650e8271eba74ae7}} 
+\index{BloomFilter@{BloomFilter}!contains@{contains}}
+\index{contains@{contains}!BloomFilter@{BloomFilter}}
+\doxysubsubsection{\texorpdfstring{contains()}{contains()}}
+{\footnotesize\ttfamily bool Bloom\+Filter\+::contains (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{key }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Checks if a key is possibly present in the Bloom filter. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The key to check. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the key may be present, false if definitely not. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classBloomFilter_adf4c99ceec3ffe6b87df7e4a2c41c9d8}\label{classBloomFilter_adf4c99ceec3ffe6b87df7e4a2c41c9d8}} 
+\index{BloomFilter@{BloomFilter}!size@{size}}
+\index{size@{size}!BloomFilter@{BloomFilter}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily size\+\_\+t Bloom\+Filter\+::size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Returns the Bloom filter\textquotesingle{}s size in memory. 
+
+\begin{DoxyReturn}{Returns}
+Size of the bit vector. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Storage\+Engine/\mbox{\hyperlink{BloomFilter_8hpp}{Bloom\+Filter.\+hpp}}\end{DoxyCompactItemize}

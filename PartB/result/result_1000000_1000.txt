@@ -1,0 +1,54 @@
+SET: 0.00SET: 77347.33SET: 75579.15SET: 75141.01SET: 74998.05SET: 74993.73SET: 74867.41SET: 74697.53SET: 74474.18SET: 74476.61SET: 74407.39SET: 74547.38SET: 74448.67SET: 74307.58SET: 74430.26SET: 74317.41SET: 74263.12SET: 74260.14SET: 74264.07SET: 74269.03SET: 73870.96SET: 73830.52SET: 73728.98SET: 73641.20SET: 73564.41SET: 73532.89SET: 73510.47SET: 73536.73SET: 73505.28SET: 73443.99SET: 73430.92SET: 67661.05SET: 67809.08SET: 67919.68SET: 68029.44SET: 68074.29SET: 67925.51SET: 68001.89SET: 68116.97SET: 68241.89SET: 68358.12SET: 68444.45SET: 68528.01SET: 68594.59SET: 68676.44SET: 68746.61SET: 68816.62SET: 68855.86SET: 68920.77SET: 68966.83SET: 69023.34SET: 69099.33SET: 69169.01SET: 69233.51SET: 69313.24====== SET ======
+  1000000 requests completed in 14.43 seconds
+  1000 parallel clients
+  3 bytes payload
+  keep alive: 1
+  multi-thread: no
+
+0.00% <= 3 milliseconds
+0.01% <= 4 milliseconds
+0.07% <= 5 milliseconds
+5.29% <= 6 milliseconds
+68.36% <= 7 milliseconds
+94.79% <= 8 milliseconds
+98.93% <= 9 milliseconds
+99.60% <= 10 milliseconds
+99.78% <= 11 milliseconds
+99.85% <= 12 milliseconds
+99.91% <= 13 milliseconds
+99.95% <= 14 milliseconds
+99.95% <= 685 milliseconds
+99.98% <= 686 milliseconds
+100.00% <= 686 milliseconds
+69319.29 requests per second
+
+GET: 0.00GET: 78849.42GET: 77920.70GET: 76624.84GET: 76609.55GET: 76014.87GET: 75339.20GET: 74870.25GET: 74420.30GET: 73997.38GET: 73883.69GET: 73887.54GET: 73766.21GET: 73598.12GET: 73399.44GET: 73387.11GET: 73303.22GET: 73369.69GET: 73251.09GET: 72646.55GET: 72466.99GET: 72413.05GET: 72492.77GET: 72475.42GET: 72398.40GET: 72430.62GET: 72424.73GET: 72446.35GET: 72531.31GET: 72582.16GET: 72694.31GET: 72651.27GET: 72664.04GET: 72642.79GET: 72686.02GET: 72751.88GET: 72792.46GET: 72695.91GET: 72369.38GET: 72249.62GET: 72302.85GET: 72353.19GET: 72358.96GET: 72375.45GET: 72358.34GET: 72378.27GET: 72371.36GET: 72351.84GET: 72378.12GET: 72380.41GET: 72369.38GET: 72374.09GET: 72380.98GET: 72358.84GET: 72376.97====== GET ======
+  1000000 requests completed in 13.82 seconds
+  1000 parallel clients
+  3 bytes payload
+  keep alive: 1
+  multi-thread: no
+
+0.00% <= 3 milliseconds
+0.01% <= 4 milliseconds
+0.12% <= 5 milliseconds
+5.63% <= 6 milliseconds
+66.30% <= 7 milliseconds
+93.30% <= 8 milliseconds
+98.24% <= 9 milliseconds
+99.08% <= 10 milliseconds
+99.42% <= 11 milliseconds
+99.59% <= 12 milliseconds
+99.69% <= 13 milliseconds
+99.75% <= 14 milliseconds
+99.82% <= 15 milliseconds
+99.84% <= 16 milliseconds
+99.86% <= 17 milliseconds
+99.89% <= 18 milliseconds
+99.93% <= 19 milliseconds
+99.96% <= 20 milliseconds
+100.00% <= 21 milliseconds
+100.00% <= 21 milliseconds
+72364.13 requests per second
+
+

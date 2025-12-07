@@ -1,0 +1,69 @@
+\hypertarget{classRespParser}{}\doxysection{Resp\+Parser Class Reference}
+\label{classRespParser}\index{RespParser@{RespParser}}
+
+
+Parses RESP-\/2 (Redis Serialization Protocol) formatted input strings.  
+
+
+
+
+{\ttfamily \#include $<$Resp\+Parser.\+hpp$>$}
+
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structRespParser_1_1Command}{Command}}
+\begin{DoxyCompactList}\small\item\em Represents a parsed RESP command. \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structRespParser_1_1Result}{Result}}
+\begin{DoxyCompactList}\small\item\em Holds the result of a RESP parsing operation. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structRespParser_1_1Result}{Result}} \mbox{\hyperlink{classRespParser_a250637312e0a17ba84423d29682184c8}{parse}} (std\+::string\+\_\+view input)
+\begin{DoxyCompactList}\small\item\em Parses a RESP-\/2 formatted command from input. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Parses RESP-\/2 (Redis Serialization Protocol) formatted input strings. 
+
+This class provides a method to parse RESP commands such as {\ttfamily SET}, {\ttfamily GET}, and {\ttfamily DEL}, extracting the command action, key, and value where applicable. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classRespParser_a250637312e0a17ba84423d29682184c8}\label{classRespParser_a250637312e0a17ba84423d29682184c8}} 
+\index{RespParser@{RespParser}!parse@{parse}}
+\index{parse@{parse}!RespParser@{RespParser}}
+\doxysubsubsection{\texorpdfstring{parse()}{parse()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structRespParser_1_1Result}{Resp\+Parser\+::\+Result}} Resp\+Parser\+::parse (\begin{DoxyParamCaption}\item[{std\+::string\+\_\+view}]{input }\end{DoxyParamCaption})}
+
+
+
+Parses a RESP-\/2 formatted command from input. 
+
+Parses a RESP (REdis Serialization Protocol) command from input.
+
+This method processes a Redis-\/like command string and extracts the command, key, and optional value.
+
+
+\begin{DoxyParams}{Parameters}
+{\em input} & The RESP-\/2 formatted command string. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\mbox{\hyperlink{structRespParser_1_1Result}{Result}} Struct containing the parsed command and status.
+\end{DoxyReturn}
+This function tokenizes the input string and validates it as a Redis-\/like command (SET, GET, DEL). It extracts the command, key, and value (if applicable).
+
+
+\begin{DoxyParams}{Parameters}
+{\em input} & The input string to parse. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\mbox{\hyperlink{structRespParser_1_1Result}{Resp\+Parser\+::\+Result}} Struct containing the parsed command and status. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Network/\mbox{\hyperlink{RespParser_8hpp}{Resp\+Parser.\+hpp}}\item 
+Network/\mbox{\hyperlink{RespParser_8cpp}{Resp\+Parser.\+cpp}}\end{DoxyCompactItemize}

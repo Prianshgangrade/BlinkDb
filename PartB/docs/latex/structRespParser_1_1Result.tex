@@ -1,0 +1,90 @@
+\hypertarget{structRespParser_1_1Result}{}\doxysection{Resp\+Parser\+::Result Struct Reference}
+\label{structRespParser_1_1Result}\index{RespParser::Result@{RespParser::Result}}
+
+
+Holds the result of a RESP parsing operation.  
+
+
+
+
+{\ttfamily \#include $<$Resp\+Parser.\+hpp$>$}
+
+
+
+Collaboration diagram for Resp\+Parser\+::Result\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=207pt]{structRespParser_1_1Result__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Types}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172}{Status}} \{ \mbox{\hyperlink{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172af55dd88d262deb13bd5cf4e3b01d2329}{OK}}
+, \mbox{\hyperlink{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172a2d9518c337f12a9090ffd1e6ac09d35c}{ERROR}}
+ \}
+\begin{DoxyCompactList}\small\item\em Represents parsing status. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172}{Status}} \mbox{\hyperlink{structRespParser_1_1Result_a5fe8ba3f99993789debda9542c6e79b4}{status}}
+\begin{DoxyCompactList}\small\item\em Parsing status. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structRespParser_1_1Command}{Command}} \mbox{\hyperlink{structRespParser_1_1Result_a626a5c0476ff4508104113b431824461}{command}}
+\begin{DoxyCompactList}\small\item\em Parsed command details. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Holds the result of a RESP parsing operation. 
+
+Contains the parsing status ({\ttfamily OK} or {\ttfamily ERROR}) and a {\ttfamily \mbox{\hyperlink{structRespParser_1_1Command}{Command}}} object with extracted values. 
+
+\doxysubsection{Member Enumeration Documentation}
+\mbox{\Hypertarget{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172}\label{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172}} 
+\index{RespParser::Result@{RespParser::Result}!Status@{Status}}
+\index{Status@{Status}!RespParser::Result@{RespParser::Result}}
+\doxysubsubsection{\texorpdfstring{Status}{Status}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172}{Resp\+Parser\+::\+Result\+::\+Status}}}
+
+
+
+Represents parsing status. 
+
+{\ttfamily OK} indicates successful parsing, while {\ttfamily ERROR} indicates failure. \begin{DoxyEnumFields}{Enumerator}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{OK@{OK}!RespParser::Result@{RespParser::Result}}\index{RespParser::Result@{RespParser::Result}!OK@{OK}}}\mbox{\Hypertarget{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172af55dd88d262deb13bd5cf4e3b01d2329}\label{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172af55dd88d262deb13bd5cf4e3b01d2329}} 
+OK&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ERROR@{ERROR}!RespParser::Result@{RespParser::Result}}\index{RespParser::Result@{RespParser::Result}!ERROR@{ERROR}}}\mbox{\Hypertarget{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172a2d9518c337f12a9090ffd1e6ac09d35c}\label{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172a2d9518c337f12a9090ffd1e6ac09d35c}} 
+ERROR&\\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{structRespParser_1_1Result_a626a5c0476ff4508104113b431824461}\label{structRespParser_1_1Result_a626a5c0476ff4508104113b431824461}} 
+\index{RespParser::Result@{RespParser::Result}!command@{command}}
+\index{command@{command}!RespParser::Result@{RespParser::Result}}
+\doxysubsubsection{\texorpdfstring{command}{command}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structRespParser_1_1Command}{Command}} Resp\+Parser\+::\+Result\+::command}
+
+
+
+Parsed command details. 
+
+\mbox{\Hypertarget{structRespParser_1_1Result_a5fe8ba3f99993789debda9542c6e79b4}\label{structRespParser_1_1Result_a5fe8ba3f99993789debda9542c6e79b4}} 
+\index{RespParser::Result@{RespParser::Result}!status@{status}}
+\index{status@{status}!RespParser::Result@{RespParser::Result}}
+\doxysubsubsection{\texorpdfstring{status}{status}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structRespParser_1_1Result_ad408e1500c03c966899e4b522fe8f172}{Status}} Resp\+Parser\+::\+Result\+::status}
+
+
+
+Parsing status. 
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Network/\mbox{\hyperlink{RespParser_8hpp}{Resp\+Parser.\+hpp}}\end{DoxyCompactItemize}

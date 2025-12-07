@@ -1,0 +1,50 @@
+SET: -nanSET: 79466.14SET: 81147.70SET: 81090.55SET: 81731.27SET: 82098.32SET: 81153.23SET: 81058.82SET: 81014.99SET: 81092.41SET: 81210.32SET: 81429.30SET: 81472.84SET: 81383.88SET: 81460.73SET: 81675.02SET: 81556.86SET: 81740.77SET: 81732.06SET: 81833.30SET: 81812.44SET: 81810.52SET: 81764.95SET: 81809.25SET: 81906.02SET: 82002.24SET: 81955.85SET: 81903.57SET: 81926.44SET: 82011.03SET: 81885.88SET: 81896.66SET: 81918.76SET: 81940.12SET: 81638.51SET: 81870.07SET: 81917.89SET: 81889.63SET: 81952.63SET: 81940.52SET: 82027.20SET: 82064.87SET: 82132.65SET: 82100.36SET: 82119.53SET: 82108.52SET: 82190.94SET: 82133.18SET: 82152.98====== SET ======
+  1000000 requests completed in 12.18 seconds
+  10 parallel clients
+  3 bytes payload
+  keep alive: 1
+  multi-thread: no
+
+94.37% <= 0.1 milliseconds
+97.60% <= 0.2 milliseconds
+98.49% <= 0.3 milliseconds
+99.09% <= 0.4 milliseconds
+99.47% <= 0.5 milliseconds
+99.69% <= 0.6 milliseconds
+99.84% <= 0.7 milliseconds
+99.91% <= 0.8 milliseconds
+99.94% <= 0.9 milliseconds
+99.96% <= 1.0 milliseconds
+99.97% <= 1.1 milliseconds
+99.98% <= 1.2 milliseconds
+99.99% <= 1.3 milliseconds
+99.99% <= 1.4 milliseconds
+99.99% <= 1.5 milliseconds
+99.99% <= 1.6 milliseconds
+99.99% <= 1.7 milliseconds
+99.99% <= 1.8 milliseconds
+99.99% <= 2 milliseconds
+100.00% <= 3 milliseconds
+100.00% <= 4 milliseconds
+100.00% <= 6 milliseconds
+100.00% <= 7 milliseconds
+100.00% <= 8 milliseconds
+100.00% <= 8 milliseconds
+82128.78 requests per second
+
+GET: 48666.67GET: 75267.71GET: 78700.40GET: 80103.45GET: 80513.95GET: 80782.30GET: 80430.85GET: 80276.52GET: 80582.84GET: 80950.31GET: 81282.75GET: 81517.07GET: 81723.04GET: 81814.08GET: 82084.19GET: 82167.29GET: 82551.20GET: 82759.98GET: 82807.50GET: 83132.52GET: 83280.97GET: 83317.09GET: 83339.57GET: 83485.75GET: 83624.08GET: 83690.27GET: 83897.29GET: 83996.15GET: 83985.15GET: 84008.96GET: 84044.11GET: 84100.34GET: 84037.23GET: 84040.83GET: 83997.77GET: 84112.18GET: 84116.51GET: 84236.34GET: 84264.10GET: 84291.16GET: 84173.03GET: 84037.35GET: 83928.41GET: 83831.32GET: 83804.53GET: 83709.97GET: 83679.94GET: 83700.62====== GET ======
+  1000000 requests completed in 11.95 seconds
+  10 parallel clients
+  3 bytes payload
+  keep alive: 1
+  multi-thread: no
+
+99.97% <= 1 milliseconds
+100.00% <= 2 milliseconds
+100.00% <= 3 milliseconds
+100.00% <= 4 milliseconds
+100.00% <= 9 milliseconds
+100.00% <= 9 milliseconds
+83675.01 requests per second
+
+

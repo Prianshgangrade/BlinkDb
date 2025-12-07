@@ -1,0 +1,105 @@
+\hypertarget{classBlinkStore}{}\doxysection{Blink\+Store Class Reference}
+\label{classBlinkStore}\index{BlinkStore@{BlinkStore}}
+
+
+A high-\/performance key-\/value store with Map.  
+
+
+
+
+{\ttfamily \#include $<$Blink\+Store.\+hpp$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classBlinkStore_acf019ad8df9bd1a3ce61b91a6a06d3b6}{Blink\+Store}} (size\+\_\+t max\+Memory=0)
+\begin{DoxyCompactList}\small\item\em Constructs \mbox{\hyperlink{classBlinkStore}{Blink\+Store}} with dynamic memory limits. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classBlinkStore_a00f95fc3719d8f2fd4e8ad3a0a1ba92c}{set}} (const std\+::string \&key, const std\+::string \&value)
+\begin{DoxyCompactList}\small\item\em Sets a key-\/value pair in the store. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classBlinkStore_adcbfa8ebfc24e00d9b8045c146e4c82b}{get}} (const std\+::string \&key)
+\begin{DoxyCompactList}\small\item\em Retrieves a value by key. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBlinkStore_a86879201ed8dc3597b5d9d861284f558}{del}} (const std\+::string \&key)
+\begin{DoxyCompactList}\small\item\em Deletes a key from the store. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A high-\/performance key-\/value store with Map. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classBlinkStore_acf019ad8df9bd1a3ce61b91a6a06d3b6}\label{classBlinkStore_acf019ad8df9bd1a3ce61b91a6a06d3b6}} 
+\index{BlinkStore@{BlinkStore}!BlinkStore@{BlinkStore}}
+\index{BlinkStore@{BlinkStore}!BlinkStore@{BlinkStore}}
+\doxysubsubsection{\texorpdfstring{BlinkStore()}{BlinkStore()}}
+{\footnotesize\ttfamily Blink\+Store\+::\+Blink\+Store (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{max\+Memory = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Constructs \mbox{\hyperlink{classBlinkStore}{Blink\+Store}} with dynamic memory limits. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em max\+Memory} & User-\/defined max RAM usage (0 = auto-\/detect). \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classBlinkStore_a86879201ed8dc3597b5d9d861284f558}\label{classBlinkStore_a86879201ed8dc3597b5d9d861284f558}} 
+\index{BlinkStore@{BlinkStore}!del@{del}}
+\index{del@{del}!BlinkStore@{BlinkStore}}
+\doxysubsubsection{\texorpdfstring{del()}{del()}}
+{\footnotesize\ttfamily bool Blink\+Store\+::del (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{key }\end{DoxyParamCaption})}
+
+
+
+Deletes a key from the store. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The key to delete. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the key existed and was deleted, false otherwise. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classBlinkStore_adcbfa8ebfc24e00d9b8045c146e4c82b}\label{classBlinkStore_adcbfa8ebfc24e00d9b8045c146e4c82b}} 
+\index{BlinkStore@{BlinkStore}!get@{get}}
+\index{get@{get}!BlinkStore@{BlinkStore}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily std\+::string Blink\+Store\+::get (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{key }\end{DoxyParamCaption})}
+
+
+
+Retrieves a value by key. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The key to fetch. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The value if found, otherwise an empty string. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classBlinkStore_a00f95fc3719d8f2fd4e8ad3a0a1ba92c}\label{classBlinkStore_a00f95fc3719d8f2fd4e8ad3a0a1ba92c}} 
+\index{BlinkStore@{BlinkStore}!set@{set}}
+\index{set@{set}!BlinkStore@{BlinkStore}}
+\doxysubsubsection{\texorpdfstring{set()}{set()}}
+{\footnotesize\ttfamily void Blink\+Store\+::set (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{key,  }\item[{const std\+::string \&}]{value }\end{DoxyParamCaption})}
+
+
+
+Sets a key-\/value pair in the store. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The key to store. \\
+\hline
+{\em value} & The value associated with the key. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Storage\+Engine/\mbox{\hyperlink{BlinkStore_8hpp}{Blink\+Store.\+hpp}}\item 
+Storage\+Engine/\mbox{\hyperlink{BlinkStore_8cpp}{Blink\+Store.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,37 @@
+SET: 0.00====== SET ======
+  10000 requests completed in 0.13 seconds
+  1000 parallel clients
+  3 bytes payload
+  keep alive: 1
+  multi-thread: no
+
+0.01% <= 4 milliseconds
+4.94% <= 5 milliseconds
+36.61% <= 6 milliseconds
+73.11% <= 7 milliseconds
+90.39% <= 8 milliseconds
+95.80% <= 9 milliseconds
+97.58% <= 10 milliseconds
+98.75% <= 11 milliseconds
+99.84% <= 12 milliseconds
+100.00% <= 12 milliseconds
+76923.08 requests per second
+
+GET: 0.00====== GET ======
+  10000 requests completed in 0.13 seconds
+  1000 parallel clients
+  3 bytes payload
+  keep alive: 1
+  multi-thread: no
+
+0.01% <= 3 milliseconds
+1.46% <= 4 milliseconds
+5.67% <= 5 milliseconds
+25.28% <= 6 milliseconds
+72.88% <= 7 milliseconds
+98.56% <= 8 milliseconds
+99.37% <= 9 milliseconds
+100.00% <= 9 milliseconds
+76335.88 requests per second
+
+
